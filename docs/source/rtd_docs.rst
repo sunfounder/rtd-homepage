@@ -1,9 +1,16 @@
 
-Welcome to SunFounder's Documentations!
-============================================
+.. include:: /index.rst
+   :start-after: start_hello_message
+   :end-before: end_hello_message
+
+Documentations
+=============================
+
+Browse full documentation for each kit and platform.
+
 
 Learning Kits
-===========================
+---------------------------
 
 **Raspberry Pi**
 
@@ -44,7 +51,7 @@ Learning Kits
 
 
 Robot Kits
-===================
+------------------------
 
 **Raspberry Pi**
 
@@ -70,7 +77,7 @@ Robot Kits
 
 
 Projects
-=====================
+----------------------
 
 **Raspberry Pi**
 
@@ -97,7 +104,7 @@ Projects
 **Arduino**
 
 Screens(Raspberry Pi)
-=============================
+--------------------------------
 
 * `3.5'' IPS Touch Screen <https://docs.sunfounder.com/projects/35-ips-screen/en/latest/>`_
 * `TS-10 L 10.1” Touch Screen <https://docs.sunfounder.com/projects/ts10l/en/latest/index.html>`_
@@ -110,7 +117,8 @@ Screens(Raspberry Pi)
 * `Rascam- DIY Camera Kit <https://docs.sunfounder.com/projects/rascam/en/latest/index.html>`_
 
 Others
-==============
+--------------------
+
 * `Ezblock 3 <https://docs.sunfounder.com/projects/ezblock3/en/latest/>`_
 * `SunFounder Create Agent <https://docs.sunfounder.com/projects/sunfounder-create-agent/en/latest/>`_
 * `Fusion HAT+ <https://fusion-hat.readthedocs.io/en/latest/index.html>`_
