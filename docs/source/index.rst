@@ -24,7 +24,7 @@ Explore SunFounder documentation and video courses below. Click a card to open t
         <div style="text-align:center;">
             <a href="rtd_docs.html"
                style="display:block; border-radius:12px; overflow:hidden; text-decoration:none;">
-                <img src="_static/images/docs_home.jpg"
+                <img src="_static/images/docs_home.png"
                      alt="Documentation"
                      style="width:100%; display:block; border-radius:12px;">
             </a>
