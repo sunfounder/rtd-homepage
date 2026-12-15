@@ -29,7 +29,8 @@ Learning Kits
 
 **Arduino**
 
-
+* `IoT & AI STARTER KIT with Arduino Nano ESP32 <https://docs.sunfounder.com/projects/nano-esp32-kit/en/latest/>`_
+* `AI Starter Kit with Arduino UNO Q <https://docs.sunfounder.com/projects/unoq-ai-kit/en/latest/index.html>`_
 * `Inventor Lab Kit with original Arduino UNO R3 <https://docs.sunfounder.com/projects/inventor-lab-kit/en/latest/>`_
 * `Beginner's Lab Kit with original Arduino UNO R3 <https://docs.sunfounder.com/projects/beginners-lab-kit/en/latest/>`_
 * `Universal Maker Sensor Kit <https://docs.sunfounder.com/projects/umsk/en/latest/>`_
